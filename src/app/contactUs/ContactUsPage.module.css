@@ -1,0 +1,75 @@
+.container{
+  gap: 50px;
+}
+.title {
+    font-size: 60px;
+    font-weight: 310;
+}
+.details{
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.welcome{
+  font-size: 30px;
+  font-weight: 290;
+  margin-bottom: 20px;
+}
+.detail{
+  font-size: 20px;
+  display: flex;
+  align-items: column;
+}
+.complaint{
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  gap: 20px;
+}
+.subheadding{
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+.button{
+    padding: 16px 20px;
+    border: none;
+    border-radius: 5px;
+    width: max-content;
+    font-weight: bold;
+}
+.buttoncontainer{
+  width: max-content;
+  padding: 10px 20px;
+}
+.popupOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5); /* dim background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.popup {
+  background-color: transparent;
+  padding: 2rem;
+  border: none;
+  width:auto;
+  max-width: 90%;
+  position: relative;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}

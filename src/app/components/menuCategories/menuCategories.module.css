@@ -1,0 +1,31 @@
+.categoryList {
+  margin-top: 35px;
+  margin-bottom: 60px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.categoryItem {
+  padding: 10px 25px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+.categoryItem.music {
+  background-color: rgba(255, 255, 0, 0.411);
+}
+.categoryItem.food {
+    background-color: rgba(255, 157, 60, 0.384);
+}
+.categoryItem.travel {
+    background-color: rgba(145, 135, 255, 0.445);
+}
+.categoryItem.creative {
+    background-color: rgba(127, 255, 212, 0.348);
+}
+.categoryItem.fashion {
+    background-color: rgba(255, 192, 203, 0.353);
+}
+.categoryItem.coding {
+  background-color: rgba(255, 0, 0, 0.389);
+}
