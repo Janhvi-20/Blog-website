@@ -1,5 +1,5 @@
 import React from "react";
-import ContactUsPage from "./contactUsPage";
+import ContactUsPage from "./ContactUsPage";
 const ContactUs = () => {
     return (
         <div> 
