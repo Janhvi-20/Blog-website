@@ -6,8 +6,7 @@ import styles from './auth_link.module.css'
 import Link from "next/link";
 import { signOut, useSession } from 'next-auth/react';
 
-//authentication status mentained 
-// managing the links with which authentication is don
+
 
 const Auth_link = () =>{
 
@@ -16,16 +15,16 @@ const Auth_link = () =>{
 
     return (<>
     {
-        status == "unauthenticated" ? (   //not authenticated = login option
+        status == "unauthenticated" ? (   
             <Link href = "/login" className={styles.link} >Login</Link>
         ) : (
             <>
-            <Link href ="/write" className={styles.link}>Write</Link>   {/*authenticated logout option shown*/}
+            <Link href ="/write" className={styles.link}>Write</Link>  
             <span className={styles.link} onClick={signOut}>Logout</span>
             </>
         )
     }
-    <div className={styles.burger} onClick={() => setOpen(!open)}>  {/* for phone design*/}
+    <div className={styles.burger} onClick={() => setOpen(!open)}>  
         <div className={styles.line}></div>
         <div className={styles.line}></div>
         <div className={styles.line}></div>
@@ -40,7 +39,7 @@ const Auth_link = () =>{
             <Link href = "/login">Login</Link>
             ) : (
             <>
-            <Link href ="/write">Write</Link>   {/* authenticated logout option shown */}
+            <Link href ="/write">Write</Link>   
             <span className={styles.link}>Logout</span>
             </>
             )
