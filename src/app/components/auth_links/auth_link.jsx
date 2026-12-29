@@ -36,11 +36,11 @@ const Auth_link = () =>{
             <Link href="/">About</Link>
             <Link href="/contactUs">Contact</Link>
             {
-            status == "notauthenticated" ? (   //not authenticated = login option
+            status == "notauthenticated" ? (   
             <Link href = "/login">Login</Link>
             ) : (
             <>
-            <Link href ="/write">Write</Link>   //authenticated logout option shown
+            <Link href ="/write">Write</Link>   {/* authenticated logout option shown */}
             <span className={styles.link}>Logout</span>
             </>
             )
