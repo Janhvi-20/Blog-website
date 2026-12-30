@@ -1,10 +1,10 @@
 # ideaJam
 
+**Live website:** [Open ideaJam](https://blog-website-amber-three.vercel.app)
+
 ideaJam is a personal blog project for discovering and sharing stories, ideas, and creative work. It brings together a visual homepage, topic-based browsing, an authoring flow, reader comments, and a contact channel in one place.
 
 ![ideaJam homepage](public/readme/ideajam-homepage.png)
-
-**Live website:** [blog-website-amber-three.vercel.app](https://blog-website-amber-three.vercel.app)
 
 ## Vision
 
